@@ -5,7 +5,7 @@ Lovelace is supposed to work as the main interface between HomeAssistant and the
 * Home
 * [Weather](https://github.com/adr29truck/HomeAssistant/wiki/Lovelace/#the-current-weather-page-in-lovlace)
 * Multimedia
-* Commute/traffic
+* [Commute/Traffic](https://github.com/adr29truck/HomeAssistant/wiki/Lovelace#the-current-commute-page-in-lovelace)
 * Lawnmover
 * [Settings](https://github.com/adr29truck/HomeAssistant/wiki/Lovelace/#the-current-settings-page-in-lovlace)
 
