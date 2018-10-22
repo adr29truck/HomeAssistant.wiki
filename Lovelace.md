@@ -1,7 +1,20 @@
-The current weather page in **lovlace**.
-![lovelace weather page](https://i.imgur.com/fPj8pWj.png)
-*Updated 07/10-2018
+# Welcome to my lovelace page. 
+Lovelace is supposed to work as the main interface between HomeAssistant and the user. Therefore it is designed for ease of use and for presenting information in an easy to understand way.
+
+### Current views: 
+* Home
+* [Weather](https://github.com/adr29truck/HomeAssistant/wiki/Lovelace/_edit#the-current-weather-page-in-lovlace)
+* Multimedia
+* Commute/traffic
+* Lawnmover
+* [Settings](https://github.com/adr29truck/HomeAssistant/wiki/Lovelace/_edit#the-current-settings-page-in-lovlace)
+
 ***
-The current settings page in **lovlace**.
+
+### The current _*weather*_ page **lovlace**.
+![lovelace weather page](https://i.imgur.com/fPj8pWj.png)
+_*Updated 07/10-2018_
+***
+### The current _*settings*_ page in **lovlace**.
 ![lovelace settings page](https://i.imgur.com/2jprUiV.png)
-*Updated 07/10-2018
+_*Updated 07/10-2018_
