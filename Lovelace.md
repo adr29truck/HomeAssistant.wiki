@@ -18,3 +18,7 @@ _*Updated 07/10-2018_
 ### The current _*settings*_ page in **lovlace**.
 ![lovelace settings page](https://i.imgur.com/2jprUiV.png)
 _*Updated 07/10-2018_
+***
+### The current _*Commute*_ page in **lovelace**
+![Image over the commute page](https://i.imgur.com/iT1bbw5.jpg)
+_*Updated 22/10-2018_
